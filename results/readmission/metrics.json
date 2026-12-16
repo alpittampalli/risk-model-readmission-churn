@@ -1,0 +1,72 @@
+{
+  "case": "readmission",
+  "title": "Healthcare: 30-day hospital readmission",
+  "rows": {
+    "total": 99343,
+    "train": 59814,
+    "valid": 19727,
+    "test": 19802
+  },
+  "base_rate": 0.11388824577474005,
+  "models": {
+    "logistic_regression": {
+      "auc": 0.6654545213804384,
+      "pr_auc": 0.21544697306397587,
+      "brier": 0.09511034509332275,
+      "log_loss": 0.3319701086433196,
+      "base_rate": 0.11190788809211191,
+      "mean_predicted": 0.11407666403498688,
+      "top_decile_rate": 0.26515151515151514,
+      "top_decile_lift": 2.3693728804288368,
+      "top_decile_capture": 0.23691335740072203
+    },
+    "gradient_boosting_raw": {
+      "auc": 0.6785325934109877,
+      "pr_auc": 0.24143849538933976,
+      "brier": 0.09377033792518194,
+      "log_loss": 0.3275463860622343,
+      "base_rate": 0.11190788809211191,
+      "mean_predicted": 0.11318550418811024,
+      "top_decile_rate": 0.2863636363636364,
+      "top_decile_lift": 2.5589227108631443,
+      "top_decile_capture": 0.25586642599277976
+    },
+    "gradient_boosting_calibrated": {
+      "auc": 0.6770629333269285,
+      "pr_auc": 0.22719008175169492,
+      "brier": 0.09400445512584432,
+      "log_loss": 0.3303382659874253,
+      "base_rate": 0.11190788809211191,
+      "mean_predicted": 0.11503828650149174,
+      "top_decile_rate": 0.28484848484848485,
+      "top_decile_lift": 2.5453834372606936,
+      "top_decile_capture": 0.2545126353790614
+    }
+  },
+  "trees": 301,
+  "decision": {
+    "intervention": "post-discharge care-transition outreach",
+    "currency": "$",
+    "cost_per_intervention": 400.0,
+    "value_per_prevented": 15000.0,
+    "effect": 0.2,
+    "threshold_from_validation": 0.12098765432098765,
+    "breakeven_probability": 0.13333333333333333,
+    "test_share_targeted": 0.3499141500858499,
+    "test_outcomes_reached_share": 0.5821299638989169,
+    "test_net_value": 1098400.0,
+    "test_net_value_per_1000": 55469.14453085547,
+    "test_net_value_treat_everyone_per_1000": -64276.33572366428,
+    "test_best_possible_threshold": {
+      "threshold": 0.15532286212914484,
+      "breakeven_probability": 0.13333333333333333,
+      "share_targeted": 0.25174224825775177,
+      "n_targeted": 4985,
+      "net_value": 1141000.0,
+      "net_value_per_1000_people": 57620.44237955762,
+      "outcomes_reached": 1045,
+      "share_of_outcomes_reached": 0.47157039711191334,
+      "net_value_treat_everyone": -1272800.0
+    }
+  }
+}

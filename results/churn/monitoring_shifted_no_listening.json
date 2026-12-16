@@ -1,0 +1,50 @@
+{
+  "batch": "shifted_no_listening",
+  "threshold": 0.5652173913043478,
+  "n_targeted": 334,
+  "n_records": 2800,
+  "mean_score": 0.13464597177658974,
+  "score_psi": 1.1180291999246155,
+  "score_status": "alert",
+  "features_alert": [
+    "log_active_days",
+    "log_share_completed",
+    "log_share_skipped_early",
+    "log_plays",
+    "log_unique_songs",
+    "log_hours"
+  ],
+  "features_watch": [
+    "city",
+    "days_since_registration",
+    "registered_via",
+    "age"
+  ],
+  "feature_psi": {
+    "log_active_days": 7.5061,
+    "log_share_completed": 6.8938,
+    "log_share_skipped_early": 6.8937,
+    "log_plays": 6.8543,
+    "log_unique_songs": 6.8535,
+    "log_hours": 6.8082,
+    "city": 0.1892,
+    "days_since_registration": 0.178,
+    "registered_via": 0.1759,
+    "age": 0.1491,
+    "last_payment_method": 0.0858,
+    "gender": 0.0548,
+    "days_until_expiry": 0.0117,
+    "last_list_price": 0.0053,
+    "mean_amount_paid": 0.0047,
+    "last_amount_paid": 0.0046,
+    "last_plan_days": 0.0018,
+    "days_since_first_tx": 0.0006,
+    "days_since_last_tx": 0.0004,
+    "mean_discount": 0.0,
+    "n_transactions": 0.0,
+    "n_cancels": 0.0,
+    "share_auto_renew": 0.0,
+    "last_auto_renew": 0.0,
+    "last_is_cancel": 0.0
+  }
+}

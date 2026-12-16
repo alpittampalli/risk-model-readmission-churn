@@ -1,0 +1,26 @@
+feature,label,mean_abs_shap,direction
+days_since_first_tx,Days since first transaction,0.7104620987409386,raises risk
+days_until_expiry,Days until membership expires,0.21449930404055476,raises risk
+days_since_registration,Days since registration,0.17318654495674302,lowers risk
+last_payment_method,Payment method,0.12402685742452804,categorical
+days_since_last_tx,Days since last transaction,0.10606554211599024,raises risk
+age,Age (self-reported),0.09914100848858354,lowers risk
+log_share_skipped_early,Share of songs skipped early,0.0795429107642869,raises risk
+city,City code,0.07659750264510484,categorical
+log_share_completed,Share of songs played to the end,0.06769776354163537,raises risk
+log_hours,"Hours listened, first week of March",0.06686997919361888,lowers risk
+log_plays,"Plays, first week of March",0.06613513754810854,lowers risk
+n_transactions,Transactions on record,0.06104212142878554,raises risk
+log_active_days,"Days listened, first week of March",0.04715997867789773,lowers risk
+log_unique_songs,"Unique songs, first week of March",0.046901098265405804,lowers risk
+last_is_cancel,Last transaction was a cancellation,0.04626902407967331,mixed
+share_auto_renew,Share of payments on auto-renew,0.041855024517986485,lowers risk
+n_cancels,Cancellations on record,0.01891738045268434,mixed
+registered_via,Registration channel,0.01858304506633042,categorical
+gender,Gender,0.015321883721077477,categorical
+mean_amount_paid,Average amount paid,0.013219679371974154,raises risk
+last_auto_renew,Last plan set to auto-renew,0.012085578098573035,lowers risk
+last_list_price,Plan list price,0.004580394507870657,raises risk
+last_amount_paid,Amount last paid,0.004357547700177607,mixed
+mean_discount,Average discount,0.00033637064330795303,mixed
+last_plan_days,Plan length (days),0.00021706956512775565,categorical

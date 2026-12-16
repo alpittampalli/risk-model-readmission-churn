@@ -1,0 +1,28 @@
+feature,label,mean_abs_shap,direction
+number_inpatient,Inpatient stays in prior year,0.28775124265587176,raises risk
+discharge_disposition_id,Where the patient was discharged to,0.20498915062257142,categorical
+payer_code,Payer,0.07964275750162823,categorical
+diag_1_group,Primary diagnosis group,0.07338646532529824,categorical
+medical_specialty,Admitting specialty,0.07317180339691128,categorical
+age_years,Age,0.06374282202031528,raises risk
+number_diagnoses,Number of diagnoses,0.056625018312676835,raises risk
+time_in_hospital,Days in hospital,0.04946701958111479,raises risk
+insulin,Insulin,0.04864797341343507,categorical
+num_medications,Medications during stay,0.04817388903832862,raises risk
+diag_2_group,Secondary diagnosis group,0.04707528256024076,categorical
+n_diabetes_meds,Diabetes medications prescribed,0.03908022464143106,mixed
+number_emergency,ER visits in prior year,0.038264343867882536,raises risk
+diag_3_group,Third diagnosis group,0.03345355640041455,categorical
+A1Cresult,HbA1c result,0.03012909698992044,categorical
+admission_source_id,How the patient was admitted,0.028794422202003213,categorical
+num_lab_procedures,Lab tests during stay,0.026097043982297508,raises risk
+num_procedures,Procedures during stay,0.020837394887975688,mixed
+admission_type_id,Admission type,0.017505577284860064,categorical
+metformin,Metformin,0.01586517624662473,categorical
+number_outpatient,Outpatient visits in prior year,0.01071848326699352,raises risk
+n_med_changes,Diabetes medication changes,0.009789203439651468,raises risk
+race,Race,0.007322327728974648,categorical
+gender,Gender,0.0061009840691623385,categorical
+diabetesMed,On any diabetes medication,0.0041887235782563864,categorical
+change,Diabetes medication changed,0.00382007419510807,categorical
+max_glu_serum,Max glucose serum result,0.0034384524982473802,categorical

@@ -1,0 +1,72 @@
+{
+  "case": "churn",
+  "title": "Tech: subscriber churn (KKBox, as of 2017-03-08)",
+  "rows": {
+    "total": 79933,
+    "train": 47959,
+    "valid": 15987,
+    "test": 15987
+  },
+  "base_rate": 0.10138490986200943,
+  "models": {
+    "logistic_regression": {
+      "auc": 0.910725771135374,
+      "pr_auc": 0.6892599978319317,
+      "brier": 0.04454574312896121,
+      "log_loss": 0.17309855491504347,
+      "base_rate": 0.10139488334271596,
+      "mean_predicted": 0.10091797196921613,
+      "top_decile_rate": 0.7304565353345841,
+      "top_decile_lift": 7.204076884882169,
+      "top_decile_capture": 0.7205428747686613
+    },
+    "gradient_boosting_raw": {
+      "auc": 0.9282620568150364,
+      "pr_auc": 0.8573558830047976,
+      "brier": 0.02734731897630204,
+      "log_loss": 0.11703435468146145,
+      "base_rate": 0.10139488334271596,
+      "mean_predicted": 0.10056282138288931,
+      "top_decile_rate": 0.8317698561601,
+      "top_decile_lift": 8.203272480216853,
+      "top_decile_capture": 0.8204811844540407
+    },
+    "gradient_boosting_calibrated": {
+      "auc": 0.9277694704312043,
+      "pr_auc": 0.8450641345917629,
+      "brier": 0.027179338980624523,
+      "log_loss": 0.11661605011402637,
+      "base_rate": 0.10139488334271596,
+      "mean_predicted": 0.10322520407942434,
+      "top_decile_rate": 0.8330206378986866,
+      "top_decile_lift": 8.215608228307405,
+      "top_decile_capture": 0.8217149907464528
+    }
+  },
+  "trees": 263,
+  "decision": {
+    "intervention": "retention offer (one free month)",
+    "currency": "NT$",
+    "cost_per_intervention": 149.0,
+    "value_per_prevented": 894.0,
+    "effect": 0.3,
+    "threshold_from_validation": 0.5652173913043478,
+    "breakeven_probability": 0.5555555555555556,
+    "test_share_targeted": 0.08794645649590292,
+    "test_outcomes_reached_share": 0.7766810610734115,
+    "test_net_value": 128169.79999999999,
+    "test_net_value_per_1000": 8017.1264152123595,
+    "test_net_value_treat_everyone_per_1000": -121805.89228748358,
+    "test_best_possible_threshold": {
+      "threshold": 0.5833333333333334,
+      "breakeven_probability": 0.5555555555555556,
+      "share_targeted": 0.08606993181960343,
+      "n_targeted": 1376,
+      "net_value": 128885.0,
+      "net_value_per_1000_people": 8061.862763495339,
+      "outcomes_reached": 1245,
+      "share_of_outcomes_reached": 0.7680444170265268,
+      "net_value_treat_everyone": -1947310.8
+    }
+  }
+}

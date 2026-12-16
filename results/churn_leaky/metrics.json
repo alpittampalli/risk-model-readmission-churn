@@ -1,0 +1,47 @@
+{
+  "case": "churn_leaky",
+  "title": "Tech: subscriber churn, leaky competition-style features (comparison only)",
+  "rows": {
+    "total": 970960,
+    "train": 582576,
+    "valid": 194192,
+    "test": 194192
+  },
+  "base_rate": 0.08994191315811156,
+  "models": {
+    "logistic_regression": {
+      "auc": 0.971523443027299,
+      "pr_auc": 0.8618149660604516,
+      "brier": 0.026896272278230694,
+      "log_loss": 0.10231956781534993,
+      "base_rate": 0.08994191315811156,
+      "mean_predicted": 0.0902165345662511,
+      "top_decile_rate": 0.7493691745198002,
+      "top_decile_lift": 8.33170151942912,
+      "top_decile_capture": 0.8331615710523302
+    },
+    "gradient_boosting_raw": {
+      "auc": 0.9956377072372804,
+      "pr_auc": 0.9635601531862592,
+      "brier": 0.013401379926073676,
+      "log_loss": 0.04593489578392499,
+      "base_rate": 0.08994191315811156,
+      "mean_predicted": 0.08982358690924921,
+      "top_decile_rate": 0.8514341624182502,
+      "top_decile_lift": 9.466489343199635,
+      "top_decile_capture": 0.9466391847017062
+    },
+    "gradient_boosting_calibrated": {
+      "auc": 0.9956050381666377,
+      "pr_auc": 0.9610044586901784,
+      "brier": 0.01332781662092912,
+      "log_loss": 0.045525312324061214,
+      "base_rate": 0.08994191315811156,
+      "mean_predicted": 0.09037180576945006,
+      "top_decile_rate": 0.8514341624182502,
+      "top_decile_lift": 9.466489343199635,
+      "top_decile_capture": 0.9466391847017062
+    }
+  },
+  "trees": 2312
+}
